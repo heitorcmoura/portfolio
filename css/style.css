@@ -1,8 +1,3 @@
-/* Heitor Moura — portfolio
-   Plain on purpose: white page, black text, thin rules.
-   Everything is set in Courier Prime, a Courier designed for screens,
-   with Courier New as the fallback. */
-
 :root {
   --ink: #111;
   --muted: #555;
